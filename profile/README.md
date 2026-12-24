@@ -1,6 +1,2 @@
-## Hi there 👋
-
-
-<!--
-Plcaeholder while we get stuff uploaded
--->
+# The Hydrogen Framework Project
+![banner](images/banner.png)
