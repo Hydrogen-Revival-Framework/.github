@@ -1,2 +1,2 @@
 # The Hydrogen Framework Project
-![banner](images/banner.png)
+<img src="images/banner.png" alt="Banner Image" width="100%" />
