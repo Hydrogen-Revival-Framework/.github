@@ -16,3 +16,9 @@
     </td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="path/to/dark-mode-image.svg /">
+  <source media="(prefers-color-scheme: light)" srcset="path/to/light-mode-image.svg" />
+  <img alt="Description of the image" src="path/to/default-image.svg" />
+</picture>
