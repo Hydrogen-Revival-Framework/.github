@@ -18,7 +18,7 @@
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/withai_dark.svg /">
+  <source media="(prefers-color-scheme: dark)" srcset="images/withai_dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="images/withai_light.svg" />
   <img alt="HRF is made with AI and Humans" src="images/withai_light.svg" />
 </picture>
